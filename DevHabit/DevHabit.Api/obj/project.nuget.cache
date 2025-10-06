@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0Rom/9jVYoI=",
+  "success": true,
+  "projectFilePath": "D:\\NG\\REST\\DevHabit\\DevHabit.Api\\DevHabit.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\NeethuGopan\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\NeethuGopan\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\NeethuGopan\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
